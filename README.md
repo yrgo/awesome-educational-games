@@ -63,6 +63,7 @@
 - [CS Unplugged](https://csunplugged.org/en/) - A collection of classroom activities that teach computer science concepts without using computers.
 - [Finitris](http://www.postcrashgames.com/finitris/) - See what goes into running a regular expression.
 - [Guess The Correlation](http://guessthecorrelation.com/) - Try to guess how correlated the two variables in a scatter plot are.
+- [Play Color by Number Math](https://playcolorbynumber.com/math-color-by-number) - Solve arithmetic expressions to paint pixel and vector canvases in the browser or print classroom PDFs.
 
 ## Music
 
