@@ -56,6 +56,7 @@
 
 - [Drops](https://languagedrops.com/) - Learn useful words and phrases in a languge of your choosing, with fun gameplay.
 - [Duolingo](https://www.duolingo.com/) - Learn Spanish, French and other languages for free.
+- [Sound Garden](https://liybrary.github.io/sound_garden/) - Phonics games that teach young readers blends, digraphs and vowel teams, with sounds read aloud.
 
 ## Math & Computer Science
 
