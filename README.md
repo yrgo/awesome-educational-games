@@ -56,6 +56,7 @@
 
 - [Drops](https://languagedrops.com/) - Learn useful words and phrases in a languge of your choosing, with fun gameplay.
 - [Duolingo](https://www.duolingo.com/) - Learn Spanish, French and other languages for free.
+- [JLPT Read Kana Typing](https://jlptread.com/words/typing) - Interactive Japanese hiragana, katakana, and romaji typing practice with audio and instant feedback (free, no login required).
 
 ## Math & Computer Science
 
