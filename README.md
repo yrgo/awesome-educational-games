@@ -54,6 +54,7 @@
 
 ## Languages
 
+- [BattleLingo](https://battlelingo.com/) - Learn Korean and English in real-time 1:1, 2:2 and 3:3 team battles built on typing, listening and grammar mini-games.
 - [Drops](https://languagedrops.com/) - Learn useful words and phrases in a languge of your choosing, with fun gameplay.
 - [Duolingo](https://www.duolingo.com/) - Learn Spanish, French and other languages for free.
 
