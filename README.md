@@ -23,6 +23,7 @@
 
 - [Canon Explains Exposure](http://www.canonoutsideofauto.ca/) - Learn how to give your photographs just the right amount of light.
 - [Can't Unsee](https://cantunsee.space/) - A game where your attention to details earns you a lot of coins.
+- [Draw It Once](https://pencilvsfeedback.com/once?utm_source=awesome-educational-games&utm_medium=directory&utm_campaign=channels_dec16) - Draw a shape in one continuous stroke and get a precision score. Free in the browser.
 - [Font Memory Game](https://betterwebtype.com/font-memory-game) - Recognizing different styles of fonts is one of the most challenging parts of typography.
 - [Method of Action](https://method.ac/) - A collection of games that teach you design principles.
   - [The Bézier Game](https://bezier.method.ac/) - Bézier Curves
