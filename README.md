@@ -56,6 +56,7 @@
 
 - [Drops](https://languagedrops.com/) - Learn useful words and phrases in a languge of your choosing, with fun gameplay.
 - [Duolingo](https://www.duolingo.com/) - Learn Spanish, French and other languages for free.
+- [Ready Chinese](https://readychinese.com/chinese-learning-games/) - Learn Mandarin Chinese through free, zero-login browser games covering vocabulary, radical fusion, tones, and everyday scenarios.
 
 ## Math & Computer Science
 
