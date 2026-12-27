@@ -56,6 +56,7 @@
 
 - [Drops](https://languagedrops.com/) - Learn useful words and phrases in a languge of your choosing, with fun gameplay.
 - [Duolingo](https://www.duolingo.com/) - Learn Spanish, French and other languages for free.
+- [Quizoly Spanish vocabulary quiz](https://quizoly.com/en/quiz/spanish-vocabulary-beginner) - Practise beginner Spanish with 30 multiple-choice questions and explanations.
 
 ## Math & Computer Science
 
