@@ -59,6 +59,7 @@
 
 ## Math & Computer Science
 
+- [AI Hallucination Detective](https://aiforkids.in/ai-tools/hallucination-detective/) - A free browser game where students spot made-up or incorrect claims in AI answers.
 - [Alligator Eggs!](http://worrydream.com/#!/AlligatorEggs) - A pen-and-paper game for children that teaches lambda calculus.
 - [CS Unplugged](https://csunplugged.org/en/) - A collection of classroom activities that teach computer science concepts without using computers.
 - [Finitris](http://www.postcrashgames.com/finitris/) - See what goes into running a regular expression.
