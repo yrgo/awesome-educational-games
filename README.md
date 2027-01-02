@@ -56,6 +56,7 @@
 
 - [Drops](https://languagedrops.com/) - Learn useful words and phrases in a languge of your choosing, with fun gameplay.
 - [Duolingo](https://www.duolingo.com/) - Learn Spanish, French and other languages for free.
+- [Spelling Bee Answers Today Solver](https://spellingbeeanswerstoday.com/solver/) - Free English vocabulary practice game: daily NYT Spelling Bee answers, hints, and a solver that runs entirely in your browser.
 
 ## Math & Computer Science
 
